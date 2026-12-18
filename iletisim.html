@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim | İsmail Hakkı Özlük</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pencere">
+    <div class="pencere-ust">
+      <div class="noktalar">
+        <span class="nokta kirmizi"></span>
+        <span class="nokta sari"></span>
+        <span class="nokta yesil"></span>
+      </div>
+      <div class="pencere-baslik">iletisim.html</div>
+      <div style="width:40px;"></div>
+    </div>
+
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-mark.svg" alt="İHÖ Logo">
+        <span>İsmail Hakkı Özlük</span>
+      </a>
+      <button class="menu-btn" type="button" onclick="menuAc()">☰</button>
+      <nav id="anaMenu">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="calismalarim.html">Çalışmalarım</a></li>
+          <li><a href="kimlik.html">Tasarım</a></li>
+          <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="baslik-kutu">
+        <h1>İletişim</h1>
+        <p>Bir şey sormak istersen mail atabilir veya aşağıdaki formu kullanabilirsin.</p>
+      </section>
+
+      <div class="iki-sutun">
+        <section class="kart">
+          <h3>Bilgiler</h3>
+          <div class="bilgi-satir">
+            <strong>E-posta</strong>
+            <p><a href="mailto:26370601031@subu.edu.tr">26370601031@subu.edu.tr</a></p>
+          </div>
+          <div class="bilgi-satir">
+            <strong>Öğrenci No</strong>
+            <p>26370601031</p>
+          </div>
+          <div class="bilgi-satir">
+            <strong>Şehir</strong>
+            <p>Sultanbeyli, İstanbul</p>
+          </div>
+          <div class="bilgi-satir">
+            <strong>GitHub</strong>
+            <p><a href="https://github.com/vx1r8" target="_blank">github.com/vx1r8</a></p>
+          </div>
+        </section>
+
+        <section class="kart">
+          <h3>Mesaj Yaz</h3>
+          <form id="iletisimForm" onsubmit="return formKontrol()">
+            <div class="form-grup">
+              <label for="ad">Ad Soyad</label>
+              <input type="text" id="ad" placeholder="Adın soyadın">
+            </div>
+
+            <div class="form-grup">
+              <label for="email">E-posta</label>
+              <input type="text" id="email" placeholder="ornek@mail.com">
+            </div>
+
+            <div class="form-grup">
+              <label for="konu">Konu</label>
+              <select id="konu">
+                <option>Proje</option>
+                <option>Tasarım yorumu</option>
+                <option>Ders / ödev</option>
+                <option>Diğer</option>
+              </select>
+            </div>
+
+            <div class="form-grup">
+              <label for="mesaj">Mesaj</label>
+              <textarea id="mesaj" placeholder="Kısaca yazabilirsin..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-ana">Gönder</button>
+            <div id="formMesaj" class="form-mesaj"></div>
+          </form>
+        </section>
+      </div>
+
+      <aside>
+        Site bilgisayarda sunucusuz açıldığı için form şimdilik JavaScript ile kontrol ediliyor.
+      </aside>
+    </main>
+
+    <footer>
+      <div>İsmail Hakkı Özlük - 26370601031 (2026)</div>
+      <div class="linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="calismalarim.html">Çalışmalarım</a>
+        <a href="kimlik.html">Tasarım</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

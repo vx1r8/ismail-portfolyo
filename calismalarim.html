@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Çalışmalarım | İsmail Hakkı Özlük</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pencere">
+    <div class="pencere-ust">
+      <div class="noktalar">
+        <span class="nokta kirmizi"></span>
+        <span class="nokta sari"></span>
+        <span class="nokta yesil"></span>
+      </div>
+      <div class="pencere-baslik">calismalarim.html</div>
+      <div style="width:40px;"></div>
+    </div>
+
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-mark.svg" alt="İHÖ Logo">
+        <span>İsmail Hakkı Özlük</span>
+      </a>
+      <button class="menu-btn" type="button" onclick="menuAc()">☰</button>
+      <nav id="anaMenu">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="calismalarim.html" class="aktif">Çalışmalarım</a></li>
+          <li><a href="kimlik.html">Tasarım</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="baslik-kutu">
+        <h1>Çalışmalarım</h1>
+        <p>Şimdilik kendi yaptığım iki çalışma var: WPF ile yaptığım launcher arayüzü ve önceki ödevdeki kişisel web sitem.</p>
+      </section>
+
+      <div class="filtreler">
+        <button type="button" class="filtre-btn aktif" onclick="filtrele('hepsi', this)">Hepsi</button>
+        <button type="button" class="filtre-btn" onclick="filtrele('wpf', this)">WPF</button>
+        <button type="button" class="filtre-btn" onclick="filtrele('web', this)">Web</button>
+      </div>
+
+      <section class="iki-sutun">
+        <article class="kart proje-kart" data-kategori="wpf">
+          <img src="img/platinum.gif" alt="Platinum Minecraft Launcher WPF arayüzü">
+          <h3>Platinum Launcher Arayüzü (WPF)</h3>
+          <p>
+            Minecraft launcher olarak düşündüğüm ve C# / WPF ile hazırladığım arayüz çalışması.
+            Sadece tasarım ve geçiş animasyonlarını yaptım; önizlemesini GIF olarak ekledim.
+          </p>
+          <div class="etiketler">
+            <span class="etiket">WPF</span>
+            <span class="etiket">C#</span>
+            <span class="etiket">Animasyon</span>
+          </div>
+        </article>
+
+        <article class="kart proje-kart" data-kategori="web">
+          <img src="img/sitetasarim.gif" alt="Kişisel Web Sitesi Ödev 1">
+          <h3>Kişisel Web Sitesi (Ödev 1)</h3>
+          <p>
+            Birinci ödevde hazırladığım 3 sayfalık kişisel web sitesi (Ana Sayfa, Hakkımda ve İletişim).
+            Koyu mod ve macOS pencere havasında sade bir tasarımla başladım; bu ikinci ödevde ise logo,
+            renk paleti, wireframe çizimleri ve telefon uyumu ekleyerek geliştirdim.
+          </p>
+          <div class="etiketler">
+            <span class="etiket">HTML</span>
+            <span class="etiket">CSS</span>
+            <span class="etiket">Ödev 1</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div>İsmail Hakkı Özlük - 26370601031 (2026)</div>
+      <div class="linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="calismalarim.html">Çalışmalarım</a>
+        <a href="kimlik.html">Tasarım</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

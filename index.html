@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İsmail Hakkı Özlük</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pencere">
+    <div class="pencere-ust">
+      <div class="noktalar">
+        <span class="nokta kirmizi"></span>
+        <span class="nokta sari"></span>
+        <span class="nokta yesil"></span>
+      </div>
+      <div class="pencere-baslik">index.html</div>
+      <div style="width:40px;"></div>
+    </div>
+
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-mark.svg" alt="İHÖ Logo">
+        <span>İsmail Hakkı Özlük</span>
+      </a>
+      <button class="menu-btn" type="button" onclick="menuAc()">☰</button>
+      <nav id="anaMenu">
+        <ul>
+          <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="calismalarim.html">Çalışmalarım</a></li>
+          <li><a href="kimlik.html">Tasarım</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Merhaba, ben <span class="mavi">İsmail</span>.</h1>
+          <p>
+            SUBÜ Karasu MYO Ön Yüz Yazılım Geliştirme 1. sınıf öğrencisiyim.
+            İlk ödevde yaptığım siteyi bu ödevde koyu tema, logo ve telefon uyumu ekleyerek yeniledim.
+          </p>
+          <div class="butonlar">
+            <a href="calismalarim.html" class="btn btn-ana">Çalışmalarıma Bak</a>
+            <a href="kimlik.html" class="btn btn-ikinci">Logo ve Çizimler</a>
+          </div>
+        </div>
+        <img src="img/hero-workspace.jpg" alt="Çalışma masası">
+      </section>
+
+      <section class="bolum">
+        <h2>Çalışmalarım</h2>
+        <div class="iki-sutun">
+          <article class="kart">
+            <img src="img/platinum.gif" alt="Platinum Minecraft Launcher WPF arayüzü">
+            <h3>Platinum Launcher Arayüzü (WPF)</h3>
+            <p>C# ve WPF ile hazırladığım animasyonlu Minecraft launcher arayüzü. Sadece tasarım ve animasyon kısmı yapıldı.</p>
+            <div class="etiketler">
+              <span class="etiket">WPF</span>
+              <span class="etiket">C#</span>
+              <span class="etiket">Animasyon</span>
+            </div>
+          </article>
+
+          <article class="kart">
+            <img src="img/sitetasarim.gif" alt="Kişisel Web Sitesi Ödev 1">
+            <h3>Kişisel Web Sitesi (Ödev 1)</h3>
+            <p>İlk ödevde hazırladığım 3 sayfalık (Ana Sayfa, Hakkımda, İletişim) koyu temalı ve macOS pencere görünümlü site.</p>
+            <div class="etiketler">
+              <span class="etiket">HTML</span>
+              <span class="etiket">CSS</span>
+              <span class="etiket">Ödev 1</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>İsmail Hakkı Özlük - 26370601031 (2026)</div>
+      <div class="linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="calismalarim.html">Çalışmalarım</a>
+        <a href="kimlik.html">Tasarım</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
